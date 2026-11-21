@@ -16,19 +16,22 @@ rappelle toutes ces commandes.
 
 ## Préparer
 
-1. Copiez ce dossier dans `~/dwwm/dwwm-tp/semaine-07/soutien/`
-   (voir le `README.md` à la racine du dépôt).
+1. Copiez ce dossier dans le dossier soutien de la semaine en cours,
+   par exemple `~/dwwm/dwwm-tp/semaine-08/soutien/`
+   (voir le `README.md` à la racine du dépôt). Dans les commandes
+   ci-dessous, remplacez `08` par le numéro de la semaine en cours.
 2. Allez dans la copie :
 
    ```bash
    # cd : se déplacer dans un dossier
-   cd ~/dwwm/dwwm-tp/semaine-07/soutien/terminal-fichiers-1
+   cd ~/dwwm/dwwm-tp/semaine-08/soutien/terminal-fichiers-1
    # pwd : afficher le dossier où l'on se trouve
    pwd
    ```
 
 **Vous devez voir** : un chemin qui se termine par
-`semaine-07/soutien/terminal-fichiers-1`.
+`semaine-08/soutien/terminal-fichiers-1` (avec le numéro
+de la semaine en cours).
 
 Toutes les commandes qui suivent se lancent depuis ce dossier.
 Si vous vous perdez, retapez la commande `cd` ci-dessus.
@@ -126,7 +129,7 @@ Depuis `~/dwwm/dwwm-tp` :
 
 ```bash
 git status
-git add semaine-07/soutien/terminal-fichiers-1
+git add semaine-08/soutien/terminal-fichiers-1
 git commit -m "Ajoute l'exercice de terminal sur les fichiers"
 git push
 ```
