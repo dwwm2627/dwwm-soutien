@@ -4,9 +4,9 @@ export function countLongNames(names, minLength) {
   return -1;
 }
 
-// Part 2: totalVisits(visitsByDay) returns the sum of the values of the object.
-export function totalVisits(visitsByDay) {
-  // TODO: Object.values, then a for...of loop.
+// Part 2: totalVisits(days) returns the sum of the visits of all the objects of the array.
+export function totalVisits(days) {
+  // TODO: a for...of loop on days, reading entry.visits.
   return -1;
 }
 

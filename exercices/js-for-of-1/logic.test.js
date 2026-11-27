@@ -11,12 +11,17 @@ test('partie 1 : un tableau vide donne 0', () => {
   assert.equal(countLongNames([], 3), 0);
 });
 
-test("partie 2 : la somme des valeurs de l'objet", () => {
-  assert.equal(totalVisits({ lundi: 120, mardi: 80, mercredi: 45 }), 245);
+test('partie 2 : la somme des visites du tableau d\'objets', () => {
+  const days = [
+    { day: 'lundi', visits: 120 },
+    { day: 'mardi', visits: 80 },
+    { day: 'mercredi', visits: 45 },
+  ];
+  assert.equal(totalVisits(days), 245);
 });
 
-test('partie 2 : un objet vide donne 0', () => {
-  assert.equal(totalVisits({}), 0);
+test('partie 2 : un tableau vide donne 0', () => {
+  assert.equal(totalVisits([]), 0);
 });
 
 test('partie 3 : les noms des champs vides, dans l\'ordre', () => {

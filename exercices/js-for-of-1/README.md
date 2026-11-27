@@ -1,7 +1,8 @@
-# La boucle for...of : un tableau, un objet, un formulaire
+# La boucle for...of : un tableau, des objets, un formulaire
 
 **Durée** : 30 minutes.
-**But** : parcourir trois sortes de données avec la même boucle.
+**But** : parcourir trois sortes de données avec la même boucle : un tableau de noms,
+un tableau d'objets, les champs d'un formulaire.
 Les parties 1 et 2 s'écrivent dans `logic.js` (des tests les vérifient) ;
 la partie 3 dans `logic.js`, puis dans `app.js`, pour la page.
 
@@ -48,24 +49,32 @@ Par exemple, `countLongNames(['Brest', 'Ouessant', 'Vannes'], 6)` renvoie `2`.
 
 **Vous devez voir** : les deux tests « partie 1 » au vert.
 
-## Partie 2 — Les valeurs d'un objet
+## Partie 2 — Un tableau d'objets
 
-Un objet range des valeurs sous des noms : `{ lundi: 120, mardi: 80 }`.
-Un objet ne se parcourt pas directement avec `for...of`.
-`Object.values(objet)` renvoie un **tableau** de ses valeurs, dans l'ordre :
-`Object.values({ lundi: 120, mardi: 80 })` donne `[120, 80]`.
-On parcourt ensuite ce tableau, comme dans le rappel :
+Les visites de la semaine sont rangées dans un **tableau d'objets** (semaine 7) :
+chaque objet a un jour (`day`) et un nombre de visites (`visits`).
 
 ```js
-// Les valeurs de l'objet, rangées dans un tableau
-const counts = Object.values(visitsByDay);
-// Puis la boucle habituelle, sur ce tableau
-for (const count of counts) {
+const days = [
+  { day: 'lundi', visits: 120 },
+  { day: 'mardi', visits: 80 },
+];
 ```
 
-Dans `logic.js`, `totalVisits(visitsByDay)` renvoie la somme des valeurs.
-Par exemple, `totalVisits({ lundi: 120, mardi: 80, mercredi: 45 })` renvoie `245`,
-et un objet vide `{}` renvoie `0`.
+La boucle est la même que dans le rappel : à chaque tour, la variable vaut
+**un objet** du tableau ; on lit sa propriété avec un point.
+
+```js
+// Un tour par objet du tableau
+for (const entry of days) {
+  // entry vaut un objet : on lit son nombre de visites
+  console.log(entry.visits);
+}
+```
+
+Dans `logic.js`, `totalVisits(days)` renvoie la somme des `visits` de tous les objets.
+Par exemple, avec les trois jours `lundi` (120), `mardi` (80) et `mercredi` (45),
+elle renvoie `245` ; un tableau vide `[]` renvoie `0`.
 
 **Vous devez voir** : les deux tests « partie 2 » au vert.
 
@@ -109,4 +118,4 @@ git push
 2. **L'IA** : CS50.ai. Demandez ce que vaut la variable de la boucle
    à chaque tour, pas le code des fonctions.
 3. **MDN** : [for...of](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Statements/for...of),
-   [Object.values()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/values).
+   [travailler avec les objets](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Object_basics).
