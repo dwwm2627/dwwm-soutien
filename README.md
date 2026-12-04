@@ -2,7 +2,8 @@
 
 Ce dépôt contient les exercices de soutien de la formation.
 Chaque exercice est un dossier de `exercices/` : une consigne (`README.md`),
-des fichiers de départ et des tests.
+des fichiers de départ et des tests. Le dossier `fiches/` contient des fiches
+d'une page, à lire quand votre fichier de la semaine les cite.
 
 Votre numéro vous a été donné en séance. Le dossier de votre numéro
 (`E01/` à `E19/`) contient un fichier par semaine (`s07.md`…) :
@@ -26,7 +27,7 @@ Dans le terminal de VS Code (Git Bash sous Windows) :
 1. Allez dans le dossier : `cd ~/dwwm/dwwm-soutien`
 2. Récupérez les nouveaux exercices : `git pull`
 3. Ouvrez le fichier de la semaine dans le dossier de votre numéro,
-   par exemple `E07/s07.md`.
+   par exemple `E07/s10.md` pour la semaine 10.
 
 **Vous devez voir** : la liste de vos exercices de la semaine.
 
@@ -34,16 +35,17 @@ Dans le terminal de VS Code (Git Bash sous Windows) :
 
 Ne modifiez rien dans `dwwm-soutien` : travaillez dans votre dépôt `dwwm-tp`.
 
-1. Créez le dossier de soutien de la semaine (ici, la semaine 07) :
+1. Créez le dossier de soutien de la semaine (ici, la semaine 10 ;
+   remplacez 10 par le numéro de la semaine en cours) :
 
    ```bash
-   mkdir -p ~/dwwm/dwwm-tp/semaine-07/soutien
+   mkdir -p ~/dwwm/dwwm-tp/s10-exercices/soutien
    ```
 
-2. Copiez l'exercice (ici, `flexbox-1`) :
+2. Copiez l'exercice (ici, `js-objets-1`) :
 
    ```bash
-   cp -r ~/dwwm/dwwm-soutien/exercices/flexbox-1 ~/dwwm/dwwm-tp/semaine-07/soutien/
+   cp -r ~/dwwm/dwwm-soutien/exercices/js-objets-1 ~/dwwm/dwwm-tp/s10-exercices/soutien/
    ```
 
 3. Ouvrez la copie dans VS Code et suivez son `README.md`.
